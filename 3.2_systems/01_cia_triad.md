@@ -66,6 +66,14 @@ Understand the **Confidentiality, Integrity and Availability (CIA)** principles 
     top
     ```
 
+
+
+    <img width="1600" height="900" alt="image" src="https://github.com/user-attachments/assets/ba8a818a-9acc-43b3-8963-19abf710ee25" />
+
+
+
+
+
 **Questions**
 - Why is system uptime important?
 - What happens if a system is unavailable?
