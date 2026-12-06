@@ -49,6 +49,10 @@ Run:
 <img width="1152" height="2048" alt="image" src="https://github.com/user-attachments/assets/4543d407-e7fa-4d1f-baff-22bbe672ed9e" />
 
 
+<img width="947" height="2048" alt="image" src="https://github.com/user-attachments/assets/06c333fe-1d40-4d46-81e0-28ca2ed78fda" />
+
+
+
 ### Questions
 
 1.  What rule was added?
