@@ -8,9 +8,10 @@ Run:
 
 ### Screenshot
 
-(Add screenshot)
 
-------------------------------------------------------------------------
+
+<img width="947" height="2048" alt="image" src="https://github.com/user-attachments/assets/6fa99ac8-5c1c-4bc0-b85d-2e36ef150e0c" />
+
 
 ## Task 2 --- Capture Network Traffic
 
