@@ -24,8 +24,20 @@ last
 
 ## Questions
 - What information appears in authentication logs?
+
+- Authentication logs show login attempts, usernames, login times, successful logins, failed login attempts, and logout activities.
+
+
 - Why are logs important in cybersecurity?
+
+  Logs help monitor system activity, identify security problems, investigate incidents, and detect possible attacks.
+
+  
 - What might indicate suspicious activity?
+
+  Multiple failed login attempts, logins from unknown locations, unusual login times, and unauthorised access attempts may indicate suspicious activity.
+
+  
 
 
 ## Deliverables
